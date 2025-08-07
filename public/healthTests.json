@@ -1,0 +1,2957 @@
+[
+  {
+    "name": "17 ALPHA HYDROXY PROGESTERONE- (OHP)",
+    "name_1": "SERUM",
+    "name_2": "2 DAYS",
+    "price": 2000
+  },
+  {
+    "name": "24 Hrs Urine Calcium : Creatinine",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 600
+  },
+  {
+    "name": "A/G RATIO",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "ABNORMAL CELL",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "ABSOLUTE BASOPHIL COUNT",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "ABSOLUTE EOSINOPHIL COUNT",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "ABSOLUTE LYMPHOCYTES COUNT",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "ABSOLUTE NEUTROPHIL COUNT",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "ACE ANGIOTENSIN CONVERTING ENZYME",
+    "name_1": "SERUM",
+    "name_2": "2 DAYS",
+    "price": 2000
+  },
+  {
+    "name": "ACETYL CHOLINE RECEPTOR ANTIBODIES SERUM -ACHR",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 3000
+  },
+  {
+    "name": "ACID PHOSPHATASE(PROSTATIC FRACTION)",
+    "name_1": "SERUM",
+    "name_2": "2 DAYS",
+    "price": 400
+  },
+  {
+    "name": "ACTH PLASMA",
+    "name_1": "EDTA",
+    "name_2": "2 DAYS",
+    "price": 2000
+  },
+  {
+    "name": "ACTIVATED PARTIAL THROMBOPLASTIN TIME  (APTT)",
+    "name_1": "NA CITRATE",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "ADA ADENOSINE DEAMINASE",
+    "name_1": "SERUM/FLUID",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "ADENOVIRUS ANTIGEN",
+    "name_1": "STOOL/SWAB",
+    "name_2": "SAME DAY",
+    "price": 2000
+  },
+  {
+    "name": "ADENOVIRUS PCR",
+    "name_1": "STOOL/SWAB",
+    "name_2": "NEXT DAY",
+    "price": 4000
+  },
+  {
+    "name": "ADH (ANTI DIURETIC HORMONE)",
+    "name_1": "EDTA PLASMA",
+    "name_2": "5 DAYS",
+    "price": 5000
+  },
+  {
+    "name": "AFB CULTURE & IDENTIFICATION",
+    "name_1": "ANY SAMPLE",
+    "name_2": "42 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "AFB DRUG SENSITIVITY (SINGLE DRUG FIRST LINE 4 EACH)",
+    "name_1": "AFB GROWTH /SAMPLE",
+    "name_2": "42 DAYS+7 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "AFB DRUG SENSITIVITY ( 5 DRUGS)",
+    "name_1": "AFB GROWTH /SAMPLE",
+    "name_2": "42 DAYS+7 DAYS",
+    "price": 7500
+  },
+  {
+    "name": "AFB DRUG SENSITIVITY (10 DRUGS)",
+    "name_1": "AFB GROWTH /SAMPLE",
+    "name_2": "42 DAYS+7 DAYS",
+    "price": 15000
+  },
+  {
+    "name": "AFB SMEAR",
+    "name_1": "ANY SAMPLE",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "ALBUMIN",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "ALBUMIN URINE",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "ALCOHOL SCREEN URINE/BLOOD",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 2000
+  },
+  {
+    "name": "ALDOLASE",
+    "name_1": "SERUM",
+    "name_2": "4 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "ALDOSTERONE SERUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 3500
+  },
+  {
+    "name": "ALKALINE PHOSPHATASE (ALP)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "ALLERGY PROFILE",
+    "name_1": "SERUM",
+    "name_2": "7 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "ALPHA FETO PROTEIN (AFP)SERUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "ALPHA-DIHYDROTESTOSTERONE 5 Alpha-DHT",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "AMINO ACID QUANTITATIVE",
+    "name_1": "EDTA",
+    "name_2": "5 DAYS",
+    "price": 7000
+  },
+  {
+    "name": "AMMONIA",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "AMYLASE",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "ANA ELISA",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 800
+  },
+  {
+    "name": "ANA IFA(HEP-2)",
+    "name_1": "SERUM",
+    "name_2": "2 DAYS",
+    "price": 1200
+  },
+  {
+    "name": "ANCA (C)",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "ANCA (P)",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "ANCA C & P",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "ANCA IFA",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "ANDROSTENEDIONE",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "ANTI GBM ANTIBODY",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 2500
+  },
+  {
+    "name": "ANTI NUCLEAR ANTIBODY (ANA) PROFILE LIA",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "ANTI SPERM ANTIBODY",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "ANTI THROMBIN III ACTIVITY",
+    "name_1": "CITRATE",
+    "name_2": "5 DAYS",
+    "price": 4000
+  },
+  {
+    "name": "ANTI THYROGLOBULIN ANTIBODY",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1100
+  },
+  {
+    "name": "ANTI THYROID ANTIBODIES PANEL (ANTI TPO + ANTI TG)",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 2600
+  },
+  {
+    "name": "ANTI-MULLERIAN HORMONE (AMH) CLIA",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 2500
+  },
+  {
+    "name": "ANTI PARIETAL CELL ANTIBODY",
+    "name_1": "SERUM",
+    "name_2": "4 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "APOLIPO A1/B",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1200
+  },
+  {
+    "name": "APOLIPOPROTEIN A1",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 700
+  },
+  {
+    "name": "APOLIPOPROTEIN B",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 700
+  },
+  {
+    "name": "ASCA- IgA/IGG EACH SERUM",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2000
+  },
+  {
+    "name": "ASO (ANTI STREPTOLYSIN O) TITRE",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "ASPERGILLUS GALACTOMANNAN",
+    "name_1": "SERUM",
+    "name_2": "4 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "ASPERGILLS  IGE",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "ASPERGILLS  IGA/IGG/IGM (EACH)",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "bcr-abl  QUALITATIVE",
+    "name_1": "BONE MARROW/WB IN Na\r\nHEPARINE/EDTA",
+    "name_2": "7 DAYS",
+    "price": 5000
+  },
+  {
+    "name": "bcr-abl  QUANTIITATIVE",
+    "name_1": "BONE MARROW/WB IN Na\r\nHEPARINE/EDTA",
+    "name_2": "4 DAYS",
+    "price": 7000
+  },
+  {
+    "name": "BETA 2 GLYCOPROTEIN 1 IgG /IGM/IGA EACH",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "BETA 2 GLYCOPROTEIN 1 IgG & IGM",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 3000
+  },
+  {
+    "name": "BETA 2 MICROGLOBULIN IGG/IGM EACH",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2000
+  },
+  {
+    "name": "BETA HCG SERUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "BICARBONATE",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 350
+  },
+  {
+    "name": "Bile Acids-Total",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "BILIRUBIN  (TOTAL)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "BILIRUBIN (DIRECT & INDIRECT)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "BIOPSY  FOUR (4)SLIDE",
+    "name_1": "TISSUE",
+    "name_2": "12 DAYS",
+    "price": 3000
+  },
+  {
+    "name": "BIOPSY ONE(1) SLIDE",
+    "name_1": "TISSUE",
+    "name_2": "12 DAYS",
+    "price": 800
+  },
+  {
+    "name": "BIOPSY THREE(3) SLIDE",
+    "name_1": "TISSUE",
+    "name_2": "12 DAYS",
+    "price": 2400
+  },
+  {
+    "name": "BIOPSY TWO(2) SLIDE",
+    "name_1": "TISSUE",
+    "name_2": "12 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "BIOPSY LARGE",
+    "name_1": "TISSUE",
+    "name_2": "12 DAYS",
+    "price": 3500
+  },
+  {
+    "name": "BLEEDING & CLOTTING TIME",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "BLEEDING TIME/ CLOTTING TIME (BT/CT) EACH",
+    "name_2": "SAME DAY",
+    "price": 100
+  },
+  {
+    "name": "BLOOD GROUPING (ABO & Rh)",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "Blood pH",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "Blood RE (HB,TC,DC,ESR)",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "BNP",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 3000
+  },
+  {
+    "name": "BODY  FLUID FOR LDH",
+    "name_1": "FLUID",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "BODY FLUID FOR ACID FAST STAIN",
+    "name_1": "FLUID",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "BODY FLUID FOR ADA",
+    "name_1": "FLUID",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "BODY FLUID FOR AMYLASE",
+    "name_1": "FLUID",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "BODY FLUID FOR GRAMS STAIN",
+    "name_1": "FLUID",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "BODY FLUID FOR LIPASE",
+    "name_1": "FLUID",
+    "name_2": "SAME DAY",
+    "price": 900
+  },
+  {
+    "name": "BODY FLUID FOR PROTEIN",
+    "name_1": "FLUID",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "BODY FLUID ROUTINE ANALYSIS",
+    "name_1": "FLUID",
+    "name_2": "SAME DAY",
+    "price": 500
+  },
+  {
+    "name": "BRCA1 & BRCA2 BY NGS",
+    "name_1": "EDTA",
+    "name_2": "21 DAYS",
+    "price": 15000
+  },
+  {
+    "name": "BUN (BLOOD UREA NITROGEN)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "C PEPTIDE SERUM",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1200
+  },
+  {
+    "name": "C. DIFFICILE TOXIN A & B STOOL",
+    "name_1": "STOOL",
+    "name_2": "3 DAYS",
+    "price": 4000
+  },
+  {
+    "name": "C3 - COMPLEMENT 3",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1000
+  },
+  {
+    "name": "C4 - COMPLEMENT 4",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1000
+  },
+  {
+    "name": "CA 125 OVARIAN CANCER MARKER",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1000
+  },
+  {
+    "name": "CA 15.3 BREAST CANCER MARKER",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1200
+  },
+  {
+    "name": "CA 19.9 PANCREATIC CANCER MARKER",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1200
+  },
+  {
+    "name": "CA 72.4 GASTRIC CA MARKER",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2800
+  },
+  {
+    "name": "CALCIUM (SERUM)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "CALCIUM IONIZED SERUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "CARBAMAZEPINE / TEGRETOL (SERUM)",
+    "name_1": "SERUM",
+    "name_2": "2 DAYS",
+    "price": 1000
+  },
+  {
+    "name": "CARDIOLIPIN Ab IgA / IGG/IGM EACH",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 800
+  },
+  {
+    "name": "CATECHOLAMINES PLASMA",
+    "name_1": "EDTA",
+    "name_2": "4 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "CCP ANTIBODY (ANTI CCP)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1500
+  },
+  {
+    "name": "CD3 CD4 CD8",
+    "name_1": "EDTA",
+    "name_2": "3 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "CD4 COUNT HELPER T CELL  or CD8 COUNT SUPPRESSOR CELL ANY ONE",
+    "name_1": "EDTA",
+    "name_2": "3 DAYS",
+    "price": 2000
+  },
+  {
+    "name": "CD 19 ANALYSIS",
+    "name_1": "EDTA",
+    "name_2": "4 DAYS",
+    "price": 3500
+  },
+  {
+    "name": "CD19 CD20",
+    "name_1": "EDTA",
+    "name_2": "5 DAYS",
+    "price": 4400
+  },
+  {
+    "name": "CEA (Carcino Embryonic Antigen) SERUM",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 900
+  },
+  {
+    "name": "CENTROMERE ANTIBODIES",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "CERULOPLASMIN",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1500
+  },
+  {
+    "name": "CHIKUNGUNYA VIRUS Ab IgG or IgM (EACH)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "CHIKUNGUNYA VIRUS Ab IgG & IgM PANEL",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1000
+  },
+  {
+    "name": "Chlamydia Trachomatis (CT) Culture",
+    "name_1": "SWAB",
+    "name_2": "3 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "CHLORIDE (SERUM)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "CHLORIDE(BODY FLUID/PUS)",
+    "name_1": "FLUID/PUS",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "CHOLESTEROL HDL",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "CHOLESTEROL LDL",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "CHOLESTEROL TOTAL",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "CHROMOGRANINA (CGA)",
+    "name_1": "SERUM/EDTA",
+    "name_2": "3 DAYS",
+    "price": 5000
+  },
+  {
+    "name": "CHROMOSOME ANALYSIS - KARYOTYPE",
+    "name_1": "2 TUBES NA HEPARINE WITH HISTORY &\r\nCONTACT DETAIL",
+    "name_2": "21 DAYS",
+    "price": 3500
+  },
+  {
+    "name": "CHROMOSOME ANALYSIS - KARYOTYPE",
+    "name_1": "BONE MARROW IN NA HEPARINE WITH\r\nHISTORY & CONTACT DETAIL",
+    "name_2": "21 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "CHROMOSOME ANALYSIS - KARYOTYPE POC",
+    "name_1": "TISSUE IN SALINE WITH HISTORY &\r\nCONTACT DETAIL",
+    "name_2": "21 DAYS",
+    "price": 7000
+  },
+  {
+    "name": "CHYLE TEST",
+    "name_1": "URINE",
+    "name_2": "2 DAYS",
+    "price": 300
+  },
+  {
+    "name": "CITRATE 24 HR URINE",
+    "name_1": "URINE",
+    "name_2": "3 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "CMV ANTIBODY IgG /IGM EACH",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "Complete Blood Count (CBC)",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "COMPLETE BODY FLUID ANALYSIS",
+    "name_1": "FLUID",
+    "name_2": "SAME DAY",
+    "price": 600
+  },
+  {
+    "name": "COMPLETE HAEMOGRAM WITH ESR (CHG)",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 500
+  },
+  {
+    "name": "COOMBS TEST (DIRECT)",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 500
+  },
+  {
+    "name": "COOMBS TEST (INDIRECT)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 600
+  },
+  {
+    "name": "COPPER SERUM",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 2000
+  },
+  {
+    "name": "COPPER 24 HR URINE",
+    "name_1": "URINE",
+    "name_2": "3 DAYS",
+    "price": 3500
+  },
+  {
+    "name": "CORTISOL(E)",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 800
+  },
+  {
+    "name": "CORTISOL(M)",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 800
+  },
+  {
+    "name": "COVID-19 Ab TOTAL (IgG & IgM)",
+    "name_1": "SWAB",
+    "name_2": "SAME DAY",
+    "price": 1500
+  },
+  {
+    "name": "COVID-19 (RT PCR)",
+    "name_1": "SWAB",
+    "name_2": "SAME DAY",
+    "price": 1500
+  },
+  {
+    "name": "Covid-19 Antibody IgG(Spike Protein)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1500
+  },
+  {
+    "name": "CPK (MB)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 600
+  },
+  {
+    "name": "CPK NAC",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 500
+  },
+  {
+    "name": "CREATININE",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "CREATININE CLEARANCE TEST (24 HRS URINE)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 600
+  },
+  {
+    "name": "CRP (QUANTITATIVE)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "CT CULTURE & SENSITIVITY",
+    "name_1": "CT FLUID",
+    "name_2": "SAME DAY",
+    "price": 500
+  },
+  {
+    "name": "CULTURE ANY (EXCEPT BLOOD & URINE)",
+    "name_2": "3 DAYS",
+    "price": 500
+  },
+  {
+    "name": "CULTURE WITH MIC VALUE",
+    "name_2": "3 DAYS",
+    "price": 700
+  },
+  {
+    "name": "CULTURE (AEROBIC BLOOD)",
+    "name_1": "BLOOD",
+    "name_2": "7 DAYS",
+    "price": 1100
+  },
+  {
+    "name": "CULTURE (ANAEROBIC BLOOD)",
+    "name_1": "BLOOD",
+    "name_2": "7 DAYS",
+    "price": 1100
+  },
+  {
+    "name": "CULTURE URINE",
+    "name_1": "URINE",
+    "name_2": "3 DAYS",
+    "price": 500
+  },
+  {
+    "name": "CYCLOSPORIN C0/C2",
+    "name_1": "EDTA",
+    "name_2": "3 DAYS",
+    "price": 3200
+  },
+  {
+    "name": "CYSTATIN C",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2000
+  },
+  {
+    "name": "CYTOLOGY CELL BLOCK",
+    "name_1": "BLOCK / FLUID",
+    "name_2": "5 DAYS",
+    "price": 800
+  },
+  {
+    "name": "D- DIMER (Quantitative) PLASMA",
+    "name_1": "CITRATE",
+    "name_2": "SAME DAY",
+    "price": 1500
+  },
+  {
+    "name": "DENGUE NS1 ANTIGEN ELISA",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1000
+  },
+  {
+    "name": "DENGUE IgG CAPTURE ELISA",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 900
+  },
+  {
+    "name": "DENGUE IgM CAPTURE ELISA",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 900
+  },
+  {
+    "name": "DENGUE PROFILE  NS1 IgG & IgM ELISA",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 2100
+  },
+  {
+    "name": "DENGUE PCR",
+    "name_1": "SERUM,EDTA",
+    "name_2": "NEXT DAY",
+    "price": 3500
+  },
+  {
+    "name": "DENGUE GENOTYPING",
+    "name_1": "SERUM,EDTA",
+    "name_2": "NEXT DAY",
+    "price": 4500
+  },
+  {
+    "name": "DHEAS (Dehydroepiandrosterone Sulphate) SERUM",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1200
+  },
+  {
+    "name": "DIGOXIN",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1000
+  },
+  {
+    "name": "DOUBLE MARKER TEST (USG REPORT, WEIGHT, LMP, DOB)",
+    "name_1": "SERUM",
+    "name_2": "4 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "DRUG OF ABUSE PANEL 12 DRUGS",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 2500
+  },
+  {
+    "name": "DRUG OF ABUSE PANEL 9 DRUGS",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 2200
+  },
+  {
+    "name": "DRUG OF ABUSE PANEL 6 DRUGS",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 2000
+  },
+  {
+    "name": "ds-DNA (ELISA)",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1200
+  },
+  {
+    "name": "ds-DNA IFA",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1500
+  },
+  {
+    "name": "ECHINOCOCCUS ANTIBODY / HYDATID SEROLOGY",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 2000
+  },
+  {
+    "name": "ELECTROLYTES (NA K CL)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 750
+  },
+  {
+    "name": "ELECTROLYTES COMPREHENSIVE (NA K CL CAL PO4 HCO3)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1200
+  },
+  {
+    "name": "EPTOIN / PHENYTOIN (SERUM)",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1000
+  },
+  {
+    "name": "ER/PR",
+    "name_1": "PARRAFIN BLOCK",
+    "name_2": "7 DAYS",
+    "price": 5000
+  },
+  {
+    "name": "ER/PR/her2neu",
+    "name_1": "PARRAFIN BLOCK",
+    "name_2": "7 DAYS",
+    "price": 6500
+  },
+  {
+    "name": "ERYTHROPOIETIN ASSAY (EPO)",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 2500
+  },
+  {
+    "name": "ESR (ERYTHROCYTE SEDIMENTATION RATE)",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 100
+  },
+  {
+    "name": "ESTRADIOL E2 SERUM",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1200
+  },
+  {
+    "name": "ESTRIOL UNCONJUGATED SERUM (uE3)",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1200
+  },
+  {
+    "name": "EXTRACTABLE NUCLEAR ANTIGEN PROFILE (ENA) LIA",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "FACTOR VIII FUNCTIONAL",
+    "name_1": "CITRATE",
+    "name_2": "5 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "FACTOR IX",
+    "name_1": "CITRATE",
+    "name_2": "5 DAYS",
+    "price": 3000
+  },
+  {
+    "name": "FACTOR V LEIDEN MUTATION ANALYSIS",
+    "name_1": "CITRATE",
+    "name_2": "5 DAYS",
+    "price": 5000
+  },
+  {
+    "name": "FDP FIBRINOGEN DEGRADATION PRODUCT",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1200
+  },
+  {
+    "name": "FECAL CALPROTECTIN",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 3500
+  },
+  {
+    "name": "FERRITIN ASSAY (SERUM)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "FIBRINOGEN ASSAY",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 800
+  },
+  {
+    "name": "FILARIA ANTIGEN",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 1000
+  },
+  {
+    "name": "FILARIA DETECTION BY SMEAR (SLIDE)",
+    "name_1": "EDTA SLIDE",
+    "name_2": "SAME DAY",
+    "price": 500
+  },
+  {
+    "name": "FILARIA ANTIBODY",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 2000
+  },
+  {
+    "name": "FLUID CYTOLOGY",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 800
+  },
+  {
+    "name": "FLUORESCENT TREPONEMAL ANTIBODIES (FTA-ABS)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "FOLATE (Folic Acid) SERUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1000
+  },
+  {
+    "name": "FOLICLE STIMULATING HORMONE (FSH)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "FREE BETA HCG",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1200
+  },
+  {
+    "name": "FREE TESTOSTERONE",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1500
+  },
+  {
+    "name": "FREE THYROID FUNCTION TEST (FT3 FT4 TSH)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "FRUCTOSAMINE",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1000
+  },
+  {
+    "name": "FSH LH PROLACTIN",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 2400
+  },
+  {
+    "name": "FT3 ( CLIA)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "FT4 ( CLIA)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "FT4TSH",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 750
+  },
+  {
+    "name": "FUNGAL STAIN (KOH)",
+    "name_2": "SAME DAY",
+    "price": 500
+  },
+  {
+    "name": "FUNGUS CULTURE",
+    "name_2": "15 DAYS",
+    "price": 1400
+  },
+  {
+    "name": "G6PD (QUANTITATIVE)",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 1000
+  },
+  {
+    "name": "GAD-65 (GLUTAMIC ACID DECARBOXYLASE- 65) IgG",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 4800
+  },
+  {
+    "name": "GASTRIN",
+    "name_1": "SERUM",
+    "name_2": "4 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "GENEXPERT (TB PCR with MDR Detection - Rif )",
+    "name_1": "SPUTUM / BODY FLUID",
+    "name_2": "3 DAYS",
+    "price": 3500
+  },
+  {
+    "name": "GFR ESTIMATION(eGFR)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "GGT (GAMMA GLUTAMYL TRANSFERASE)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "Glucose Fasting (FBS)",
+    "name_1": "FLUORIDE",
+    "name_2": "SAME DAY",
+    "price": 100
+  },
+  {
+    "name": "Glucose Post Prandial (PPBS)",
+    "name_1": "FLUORIDE",
+    "name_2": "SAME DAY",
+    "price": 100
+  },
+  {
+    "name": "GLUCOSE RANDOM",
+    "name_1": "FLUORIDE",
+    "name_2": "SAME DAY",
+    "price": 100
+  },
+  {
+    "name": "GLUCOSE(FASTING & POSTPARANDIAL)",
+    "name_1": "FLURIDE",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "GLUCOSE(FLUID/PUS)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 100
+  },
+  {
+    "name": "GLYCOSYLATED HAEMOGLOBIN (HbA1C)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "GRAM STAIN",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "GROWTH HORMONE",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1500
+  },
+  {
+    "name": "GTT ROUTINE - F12",
+    "name_1": "FLURIDE",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "HAPTOGLOBULIN",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "H. PYLORI- IgA/IGG/IGM EACH",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1000
+  },
+  {
+    "name": "HB% (HAEMOGLOBIN)",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "Hb ELECTROPHORESIS HPLC THALASSEMIA SCREENING",
+    "name_1": "EDTA",
+    "name_2": "NEXT DAY",
+    "price": 1000
+  },
+  {
+    "name": "HB F(FOETAL HB)",
+    "name_1": "EDTA",
+    "name_2": "NEXT DAY",
+    "price": 1000
+  },
+  {
+    "name": "HBcAbIgM",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1000
+  },
+  {
+    "name": "HBcAbTotal",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1000
+  },
+  {
+    "name": "HBeAb.",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1000
+  },
+  {
+    "name": "HBeAg",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1000
+  },
+  {
+    "name": "HBSAB",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1000
+  },
+  {
+    "name": "HBsAg (CMIA)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 600
+  },
+  {
+    "name": "HBV QUALITATIVE PCR",
+    "name_1": "SERUM,EDTA",
+    "name_2": "4 DAYS",
+    "price": 4000
+  },
+  {
+    "name": "HBV-DNA Quantification (viral load) RT PCR",
+    "name_1": "SERUM,EDTA",
+    "name_2": "4 DAYS",
+    "price": 6000
+  },
+  {
+    "name": "HCV RNA QUALITATIVE",
+    "name_1": "SERUM,EDTA",
+    "name_2": "4 DAYS",
+    "price": 4000
+  },
+  {
+    "name": "HCV - RNA QUANTIFICATION PCR",
+    "name_1": "SERUM,EDTA",
+    "name_2": "4 DAYS",
+    "price": 6000
+  },
+  {
+    "name": "HCV GENOTYPING",
+    "name_1": "SERUM,EDTA",
+    "name_2": "4 DAYS",
+    "price": 8000
+  },
+  {
+    "name": "HBV PCR QANTITATIVE  WITH GENOTYPING",
+    "name_1": "SERUM,EDTA",
+    "name_2": "4 DAYS",
+    "price": 11000
+  },
+  {
+    "name": "HCV RNA  QUANTITATIVE PLUS GENOTYPING",
+    "name_1": "SERUM,EDTA",
+    "name_2": "4 DAYS",
+    "price": 11000
+  },
+  {
+    "name": "HBs Antibody titer (HBs -Ab)",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1000
+  },
+  {
+    "name": "HDV (HUMAN DELTA VIRUS) IGM",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 3500
+  },
+  {
+    "name": "HE4",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 3500
+  },
+  {
+    "name": "HE4 WITH ROMA INDEX",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 4000
+  },
+  {
+    "name": "HEAVY METAL ANALYSIS",
+    "name_1": "SERUM,EDTA",
+    "name_2": "4 DAYS",
+    "price": 14000
+  },
+  {
+    "name": "TRACE METAL ANALYSIS",
+    "name_1": "SERUM,EDTA",
+    "name_2": "4 DAYS",
+    "price": 14000
+  },
+  {
+    "name": "HEMOSIDERINE",
+    "name_1": "URINE",
+    "name_2": "2 DAYS",
+    "price": 400
+  },
+  {
+    "name": "Hepatitis A Virus IgG ( HAV-IgG )",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "Hepatitis A Virus IgM ( HAV-IgM )",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "Hepatitis A Virus TOTAL ( HAV-TOTAL )",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "Hepatitis C Virus IgM (HCV-IgM)  (CMIA/ECI/CLIA)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 900
+  },
+  {
+    "name": "Hepatitis C Virus TOTAL (HCV-TOTAL)  (CMIA/ECI/CLIA)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 900
+  },
+  {
+    "name": "Hepatitis E virus IgG (HEV-IgG)  ELISA",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "HEPATITIS B CORE ANTIBODY (Anti-HBc) TOTAL",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 800
+  },
+  {
+    "name": "HEPATITIS B PROFILE (HBsAg, HBcAb Tot, HBeAb,HBeAg,HBcAb IgM,HBSAB TITRE)",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 5000
+  },
+  {
+    "name": "Hepatitis E Virus IgM ( HEV IgM) (ELISA)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "Her 2 neu ( c-erb)",
+    "name_1": "PARRAFIN BLOCK",
+    "name_2": "7 DAYS",
+    "price": 3000
+  },
+  {
+    "name": "HEV TOTAL",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "Herpes Simplex Virus 1 IgG & IgM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "Herpes Simplex Virus 2 IgG & IgM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "HISTONE ANTIBODY",
+    "name_1": "SERUM",
+    "name_2": "4 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "HISTOPATH/CYTOPATHOLOGY REPORT (PER SLIDE)",
+    "name_2": "12 DAYS",
+    "price": 500
+  },
+  {
+    "name": "HIV 1&2 (CMIA)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "HIV 1&2 ANTIBODY ELISA",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "HIV-1-RNA Quantitative PLASMA",
+    "name_1": "EDTA",
+    "name_2": "3 DAYS",
+    "price": 5000
+  },
+  {
+    "name": "HLA B27 RT PCR",
+    "name_1": "EDTA",
+    "name_2": "3 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "HOMA-IR",
+    "name_1": "SUGAR FASTING, SERUM",
+    "name_2": "5 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "HOMOCYSTINE",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2000
+  },
+  {
+    "name": "HPV PCR (HUMAN PAPILOMA VIRUS)",
+    "name_1": "VAGINAL SWAB IN SPECIAL VIAL",
+    "name_2": "5 DAYS",
+    "price": 3000
+  },
+  {
+    "name": "hs CRP",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "HSV ANTIBODY (1+2) IgG",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "HSV ANTIBODY (1+2) IgM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "IgE",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 750
+  },
+  {
+    "name": "IGE SUBTYPE (E1 E2 E3)",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 2500
+  },
+  {
+    "name": "IGF- 1. SOMATOMEDIN- C",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 3000
+  },
+  {
+    "name": "IGG 4 LEVEL (PANCREATIC MARKER)",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 5800
+  },
+  {
+    "name": "IMMUNOFIXATION ELECTROPHORESIS SERUM (IFE) SPEP,FLC,B2M,HEAVY CHAIN",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 10000
+  },
+  {
+    "name": "IMMUNOFIXATION ELECTROPHORESIS URINE (IFE) PEP,FLC,B2M,HEAVY CHAIN",
+    "name_1": "SERUM,URINE",
+    "name_2": "6 DAYS",
+    "price": 12000
+  },
+  {
+    "name": "IMMUNOGLOBULIN IgA",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1200
+  },
+  {
+    "name": "IMMUNOGLOBULIN IgG",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1200
+  },
+  {
+    "name": "IMMUNOGLOBULIN IgM",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1200
+  },
+  {
+    "name": "INDIAN INK PREPERATION",
+    "name_1": "CSF",
+    "name_2": "2 DAYS",
+    "price": 1200
+  },
+  {
+    "name": "INFLUENZA A & B IGG ANTIBODY SERUM",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 6000
+  },
+  {
+    "name": "INORGANIC PHOSPHORUS",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "INSULIN (RANDOM)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 900
+  },
+  {
+    "name": "INSULIN ASSAY (FASTING)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 900
+  },
+  {
+    "name": "INSULIN ASSAY (PP)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 900
+  },
+  {
+    "name": "INTERLEUKIN-6 SERUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 3000
+  },
+  {
+    "name": "INTRINSIC FACTOR ANTIBODY IFA (SERUM)",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 4600
+  },
+  {
+    "name": "IRON PROFILE (IRONE TIBC Transferrin Saturation%)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1000
+  },
+  {
+    "name": "IRON SERUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "IRON STUDIES II COMPREHENSIVEWITH FERRITIN",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1800
+  },
+  {
+    "name": "INSULIN ANTIBODY",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 3000
+  },
+  {
+    "name": "ISLET CELL ANTIBODY (IA2)",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 3500
+  },
+  {
+    "name": "JAPANESE ENCHEPHALITIS PCR",
+    "name_1": "BLOOD/CSF",
+    "name_2": "5 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "JAC2 MUTATION ANALYSIS",
+    "name_1": "SERUM/EDTA",
+    "name_2": "5 DAYS",
+    "price": 8000
+  },
+  {
+    "name": "Jo ANTIBODY",
+    "name_1": "SERUM",
+    "name_2": "4 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "KALA-AZAR",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "KAPPA/LAMBDA FREE LIGHT CHAIN SERUM FLC",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 5800
+  },
+  {
+    "name": "Kidney/Renal Function Test Basic  (URE,CREATININE, URIC ACID, BUN, NA K CL, TOT\r\nPROTEIN, ALBUMIN)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "Kidney/Renal Function Test Large ( URE,CREATININE, URIC ACID, BUN, NA K CL, TOT\r\nPROTEIN, ALBUMIN, CALCIUM, HCO3, PHOSPHORUS, URINE RE, Hb%)",
+    "name_1": "SERUM, URINE",
+    "name_2": "SAME DAY",
+    "price": 1500
+  },
+  {
+    "name": "LBC (LIQUID BASED CYTOLOGY) PAP SMEAR",
+    "name_1": "VAGINAL SWAB IN LBC TUBE",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "LDH SERUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 500
+  },
+  {
+    "name": "LE TEST (CELLS)",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 600
+  },
+  {
+    "name": "LEISHMANIA DONOVANI IgG (RK-39)",
+    "name_1": "SERUM",
+    "name_2": "2 DAYS",
+    "price": 1600
+  },
+  {
+    "name": "LEPTOSPIRA Ab IgG",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1200
+  },
+  {
+    "name": "LEPTOSPIRA Ab IgM",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1200
+  },
+  {
+    "name": "LFT WITH GGT",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "LH (LEUTINIZING HORMONE)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "LIPASE (SERUM)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "LIPID PROFILE Serum",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 750
+  },
+  {
+    "name": "LIPOPROTEIN (a)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1200
+  },
+  {
+    "name": "LITHIUM",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 400
+  },
+  {
+    "name": "LIVER FUNCTION TEST ( LFT )",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 750
+  },
+  {
+    "name": "LKM ANTIBODY",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "LUPUS ANTICOAGULANT BY DRVVT",
+    "name_1": "CITRATE",
+    "name_2": "NEXT DAY",
+    "price": 2500
+  },
+  {
+    "name": "MAGNESIUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "MALARIA DUAL ANTIGEN BLOOD",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 750
+  },
+  {
+    "name": "MALARIA PARASITE(MP)",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "MALIGNANT CELLS",
+    "name_1": "FLUID/TISSUE",
+    "name_2": "3 DAYS",
+    "price": 400
+  },
+  {
+    "name": "MEASLES Ab IgG/IgM (Each)",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "METANEPHRINES  FREE PLASMA BLOOD",
+    "name_1": "EDTA",
+    "name_2": "4 DAYS",
+    "price": 5000
+  },
+  {
+    "name": "METANEPHRINS  URINE",
+    "name_1": "24 HRS URINE",
+    "name_2": "4 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "MICROFILARIA IN PERIPHERAL BLOOD",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "MITOCHONDRIAL ANTIBODY",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "MOG",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 6500
+  },
+  {
+    "name": "MUMPS IGG/IGM (EACH)",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1000
+  },
+  {
+    "name": "MUSK ANTIBODY",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 8000
+  },
+  {
+    "name": "MYCOBACTERIUM TUBERCULOSIS rRNA DETECTION TMA:",
+    "name_1": "EDTA",
+    "name_2": "5 DAYS",
+    "price": 3000
+  },
+  {
+    "name": "MYOGLOBIN URINE QUANTITATIVE",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2000
+  },
+  {
+    "name": "Neisseria Gonorrhoeae Culture",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 1000
+  },
+  {
+    "name": "NICOTIN",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1300
+  },
+  {
+    "name": "NIPT",
+    "name_1": "SPL VIAL",
+    "name_2": "15 DAYS",
+    "price": 14500
+  },
+  {
+    "name": "NMO",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 6500
+  },
+  {
+    "name": "Non Protien Nitrogen (NPN)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "NOR METANEPHRINES  FREE PLASMA BLOOD",
+    "name_1": "EDTA",
+    "name_2": "4 DAYS",
+    "price": 5000
+  },
+  {
+    "name": "NOR METANEPHRINS  URINE",
+    "name_1": "24 HRS URINE",
+    "name_2": "4 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "NT PRO - BNP SERUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 3500
+  },
+  {
+    "name": "OLIGOCLONAL BAND ,CSF/SERUM",
+    "name_1": "CSF,SERUM",
+    "name_2": "5 DAYS",
+    "price": 7000
+  },
+  {
+    "name": "OSMOLALITY BLOOD",
+    "name_1": "SERUM, FLUORIDE (SUGAR)",
+    "name_2": "3 DAYS",
+    "price": 600
+  },
+  {
+    "name": "OSMOLALITY URINE",
+    "name_1": "URINE. FLUORIDE (SUGAR)",
+    "name_2": "3 DAYS",
+    "price": 600
+  },
+  {
+    "name": "OSMOTIC FRAGILITY TEST",
+    "name_1": "EDTA",
+    "name_2": "3 DAYS",
+    "price": 1300
+  },
+  {
+    "name": "OPERATION THEATRE SWAB CULTURE AEROBIC & ANAEROBIC (OT SWAB CS)",
+    "name_1": "OT SWAB",
+    "name_2": "3 DAYS",
+    "price": 1000
+  },
+  {
+    "name": "OXALATE PLASMA",
+    "name_1": "WB LITHIUM HEPARIN",
+    "name_2": "6 DAYS",
+    "price": 10000
+  },
+  {
+    "name": "OXALATE 24 HR URINE",
+    "name_1": "24 HR URINE",
+    "name_2": "3 DAYS",
+    "price": 3500
+  },
+  {
+    "name": "p24 ANTIGEN (HIV Ag)",
+    "name_1": "SERUM",
+    "name_2": "1 DAY",
+    "price": 400
+  },
+  {
+    "name": "PACKED CELL VOLUME (PCV)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 100
+  },
+  {
+    "name": "PAPPA-A",
+    "name_1": "SERUM",
+    "name_2": "SERUM",
+    "price": 1300
+  },
+  {
+    "name": "PAP SMEAR (LBC)",
+    "name_1": "SWAB IN LBC KIT",
+    "name_2": "5 DAYS",
+    "price": 2000
+  },
+  {
+    "name": "PAP SMEAR / CERVICAL SMEAR (NORMAL)",
+    "name_1": "SWAB",
+    "name_2": "3 DAYS",
+    "price": 600
+  },
+  {
+    "name": "PARANEOPLASTIC PROFILE",
+    "name_1": "SERUM/CSF",
+    "name_2": "3 DAYS",
+    "price": 16000
+  },
+  {
+    "name": "PARA THYROID HORMONE (i-PTH) INTACT PTH",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1200
+  },
+  {
+    "name": "PARTIAL THROMBOPLASTIN TIME  (PTT)",
+    "name_1": "CITRATE",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "PERIPHERAL BLOOD SMEAR (PBS)",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "PHENOBARBITONE",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1000
+  },
+  {
+    "name": "PHENYTOIN",
+    "name_1": "SERUM",
+    "name_2": "4 DAYS",
+    "price": 1000
+  },
+  {
+    "name": "PHOSPHORUS/INORGANIC PHOSPHORUS/PHOSPHATE",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "PHOSPOLIPID Ab IgA/IGG/IGM (EACH)",
+    "name_1": "SERUM",
+    "name_2": "2 DAYS",
+    "price": 800
+  },
+  {
+    "name": "PITUITARY FUNCTION PROFILE",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 3500
+  },
+  {
+    "name": "PLA 2R AB",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 6000
+  },
+  {
+    "name": "PLATELET COUNT",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "Plateletcrit (PCT)",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "PNH FLAER TEST",
+    "name_1": "NA HEPARINE/TB GOLD TUBE",
+    "name_2": "7 DAYS",
+    "price": 7000
+  },
+  {
+    "name": "PORPHOBILINOGEN URINE",
+    "name_1": "URINE",
+    "name_2": "5 DAYS",
+    "price": 6400
+  },
+  {
+    "name": "POTASSIUM (SERUM)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "PREGNANCY TEST",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "PROCALCITONIN SERUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 2500
+  },
+  {
+    "name": "PROGESTERONE",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 900
+  },
+  {
+    "name": "PROLACTIN",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "PROTEIN C FUNCTIONAL",
+    "name_1": "SERUM/CITRATE",
+    "name_2": "4 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "PROTEIN ELECTROPHORESIS SERUM",
+    "name_1": "SERUM",
+    "name_2": "4 DAYS",
+    "price": 1000
+  },
+  {
+    "name": "PROTEIN S FUNCTIONAL.",
+    "name_1": "SERUM/CITRATE",
+    "name_2": "4 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "PROTEIN TOTAL (SERUM)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "PROTEIN:CREATININE (URINE)/SERUM",
+    "name_1": "URINE / SERUM",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "PROTEIN-C PROTEIN-S & ANTI THROMBIN III FUNCTIONAL",
+    "name_1": "SERUM/CITRATE",
+    "name_2": "4 DAYS",
+    "price": 12000
+  },
+  {
+    "name": "PROTHROMBIN TIME",
+    "name_1": "CITRATE",
+    "name_2": "SAME DAY",
+    "price": 500
+  },
+  {
+    "name": "PSA (FREE)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 900
+  },
+  {
+    "name": "PSA (PROSTATIC SPECIFIC ANTIGEN TEST) TOTAL",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "PUS ROUTINE ANALYSIS",
+    "name_1": "PUS",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "QUADRUPLE TEST(14 - 20 WEEKS) SERUM",
+    "name_1": "SERUM",
+    "name_2": "4 DAYS",
+    "price": 3500
+  },
+  {
+    "name": "QUANTIFERON TB GOLD",
+    "name_1": "HEPARINE",
+    "name_2": "2 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "R.D.W.",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 100
+  },
+  {
+    "name": "RA FACTOR",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "RBC INDICES",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "RETICULOCYTE COUNT",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "REVERS T3 (r -T3)",
+    "name_1": "SERUM",
+    "name_2": "7 DAYS",
+    "price": 11000
+  },
+  {
+    "name": "ROMA INDEX  (RISK OF OVARIAN MALIGNANCY ALGORITHM)",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 4000
+  },
+  {
+    "name": "ROTAVIRUS ANTIGEN",
+    "name_1": "STOOL",
+    "name_2": "5 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "RUBELLA  ANTIBODY IgG",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "RUBELLA ANTIBODY IgM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "Salmonella IgM/IGG",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "SARS COVID 19 RAPID ANTIGEN TEST",
+    "name_1": "SWAB",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "Scl-70",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "SCRUB TYPHUS Ab IGG /IGM EACH",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1000
+  },
+  {
+    "name": "SAAG (SERUM ALBUMIN ASCITIS GLOBULIN)",
+    "name_1": "SERUM/ASCITIC  FLUID",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "SEMEN ANALYSIS",
+    "name_1": "SEMEN",
+    "name_2": "WALK IN ONLY",
+    "price": 800
+  },
+  {
+    "name": "SIROLIMUS",
+    "name_1": "EDTA",
+    "name_2": "5 DAYS",
+    "price": 6000
+  },
+  {
+    "name": "SEX HORMONE BINDING GLOBULIN (SHBG) SERUM",
+    "name_1": "SERUM",
+    "name_2": "2 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "SGOT (AST)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "SGPT (ALT)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "SICKLING TEST",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "SLIDE FOR OPINION",
+    "name_1": "SLIDE",
+    "name_2": "2 DAYS",
+    "price": 600
+  },
+  {
+    "name": "SMEAR EXAMINATION FOR MP",
+    "name_1": "EDTA/SMEAR",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "SMOOTH MUSCLE ANTIBODY(ASMA) IFA",
+    "name_1": "SERUM",
+    "name_2": "4 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "Sm - ANTIBODY (ANTI SMITH AB)",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "SODIUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "SPUTUM ROUTINE ANALYSIS",
+    "name_1": "SPUTUM",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "SS-A (Anti Ro)",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "SS-B (Anti La)",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2200
+  },
+  {
+    "name": "STANDARD GTT- F123",
+    "name_1": "FLURIDE",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "STOOL FOR OVA PARASITE CYST",
+    "name_1": "STOOL",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "STOOL FOR ROUTINE EXAMINATION (WITHOUT OBT,REDUCING SUBSTANCES) BASIC",
+    "name_1": "STOOL",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "STOOL FOR ROUTINE EXAMINATION  WITH OBT,REDUCING SUBSTANCES COMPLETE",
+    "name_1": "STOOL",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "STOOL OCCULT BLOOD",
+    "name_1": "STOOL",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "STOOL REDUCING SUBSTANCE",
+    "name_1": "STOOL",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "T3(TRIIODOTHYRONINE-CLIA)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 350
+  },
+  {
+    "name": "T3T4TSH (THYROID PROFILE)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 750
+  },
+  {
+    "name": "T4 (THYROXINE- CLIA)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 350
+  },
+  {
+    "name": "TACROLIMUS / TACROGRAF LEVEL WHOLE BLOOD  Co/C2",
+    "name_1": "EDTA",
+    "name_2": "4 DAYS",
+    "price": 4000
+  },
+  {
+    "name": "TB GOLD PLUS",
+    "name_1": "NA HEPARINE/TB GOLD TUBE",
+    "name_2": "4 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "TB PCR TISSUE/BONE MARROW/BLOOD/FLUID/SPUTUM",
+    "name_2": "2 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "TESTOSTERONE",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "THROAT SWAB FOR ALBERTS STAIN(KLB)",
+    "name_1": "SWAB",
+    "name_2": "NEXT DAY",
+    "price": 400
+  },
+  {
+    "name": "THYROGLOBULIN",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 3000
+  },
+  {
+    "name": "Thyroid Peroxidase Ab (TPO)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1500
+  },
+  {
+    "name": "THYROGLOBULIN AB (ANTI TG)",
+    "name_1": "SERUM",
+    "name_2": "NEXT DAY",
+    "price": 1100
+  },
+  {
+    "name": "TIBC (Total Iron Binding Capacity) SERUM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "TISSUE CULTURE/IDENTIFICATION/SENSITIVITY(MANUAL)",
+    "name_1": "TISSUE",
+    "name_2": "5 DAYS",
+    "price": 1000
+  },
+  {
+    "name": "TISSUE TRANSGLUTAMINASE Ab IgA (tTG)",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "ToRCH 10 IgG & IgM",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 2500
+  },
+  {
+    "name": "ToRCH IgG/IGM EACH",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1500
+  },
+  {
+    "name": "ToRCH Panel 8 (IgG+IgM)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 2500
+  },
+  {
+    "name": "TOTAL IRON BINDING CAPACITY (TIBC)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "TOTAL WBC COUNT(TLC)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 100
+  },
+  {
+    "name": "TOXOPLASMA GONDII ANTIBODY IgG/IGM EACH",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "TPHA (TREPONEMA PALLIDUM HAEMOAGGLUTINITION)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "TRAB (TSH RECEPTOR ANTIBODY)",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 5000
+  },
+  {
+    "name": "TRANSFERRIN SERUM",
+    "name_1": "SERUM",
+    "name_2": "2 DAYS",
+    "price": 2500
+  },
+  {
+    "name": "TRIGLYCERIDES",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "TROPONIN  T (TROP T)",
+    "name_1": "EDTA",
+    "name_2": "SAME DAY",
+    "price": 1500
+  },
+  {
+    "name": "TROPONIN I",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1200
+  },
+  {
+    "name": "TSH ( CLIA)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "TYPHIDOT IgM or IgG Each",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "TYPHOID IgG & IgM RAPID TEST",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "TYPHOID IgG& IgM ELISA",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 800
+  },
+  {
+    "name": "U1SnRNP ANTIBODIES SERUM (EIA)",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 2400
+  },
+  {
+    "name": "UREA",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "UREA & CREATININE",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "UREA:CREATININE",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 300
+  },
+  {
+    "name": "URIC ACID",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "URINE BENCE JONES PROTEIN",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "URINE BILE SALT + BILE PIGMENTS",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 100
+  },
+  {
+    "name": "URINE CREATININE (SPOT)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "URINE FOR CALCIUM (24 HRS)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "URINE FOR CREATININE (24 HRS)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 600
+  },
+  {
+    "name": "URINE FOR CREATININE (SPOT)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "URINE FOR KETONE",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "URINE FOR MICROALBUMIN (SPOT)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 600
+  },
+  {
+    "name": "URINE FOR MICROALBUMIN : CREATININE (24hrs)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "URINE FOR MICROALBUMIN CREATININE RATIO(SPOT)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 700
+  },
+  {
+    "name": "URINE FOR PHOSPHORUS (SPOT)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 100
+  },
+  {
+    "name": "URINE FOR PROTEIN (24 HRS)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 450
+  },
+  {
+    "name": "URINE FOR PROTEIN (SPOT)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "URINE FOR REDUCING SUBSTANCE",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 60
+  },
+  {
+    "name": "URINE FOR SODIUM (SPOT)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "URINE FOR URIC ACID (24 HRS)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 250
+  },
+  {
+    "name": "URINE FOR URIC ACID (SPOT)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "Urine Microprotein/Creatinine Ratio (Spot)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "URINE OBT",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 150
+  },
+  {
+    "name": "URINE RE/ME",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 100
+  },
+  {
+    "name": "URINE SUGAR (QUALITATIVE)",
+    "name_1": "URINE",
+    "name_2": "SAME DAY",
+    "price": 30
+  },
+  {
+    "name": "VALPROIC ACID",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1000
+  },
+  {
+    "name": "VARICELLA ZOSTER IgG (CHICKEN POX) VZV IgG",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "VARICELLA ZOSTER IgM (CHICKEN POX) VZV IgM",
+    "name_1": "SERUM",
+    "name_2": "3 DAYS",
+    "price": 1500
+  },
+  {
+    "name": "VDRL (SYPHILIS)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "VDRL (SYPHILIS) IN SERIAL DILUTION",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 400
+  },
+  {
+    "name": "VIRAL RESPIRATORY PANEL",
+    "name_1": "SWAB IN VTM , EDTA",
+    "name_2": "3 DAYS",
+    "price": 12000
+  },
+  {
+    "name": "VIRAL,BACTERIA,FUNGAL PCR PROFILE OF 34 TESTS",
+    "name_1": "SWAB IN VTM , EDTA",
+    "name_2": "3 DAYS",
+    "price": 25000
+  },
+  {
+    "name": "VIRAL SEROLOGY PANEL(HBsAg, HCV,HIV 1&2) CLIA",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 1800
+  },
+  {
+    "name": "VITAMIN A (RETINOL) SERUM",
+    "name_1": "SERUM IN ALUMINUM FOIL",
+    "name_2": "5 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "VITAMIN B1 (THIAMINE) LC/MS",
+    "name_1": "SERUM IN ALUMINUM FOIL",
+    "name_2": "5 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "VITAMIN B2 (RIBOFLABIN)",
+    "name_1": "SERUM IN ALUMINUM FOIL",
+    "name_2": "5 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "VITAMIN B3 (NICOTINIC ACID)",
+    "name_1": "SERUM IN ALUMINUM FOIL",
+    "name_2": "5 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "VITAMIN B5 (PANTOTHENIC)",
+    "name_1": "SERUM IN ALUMINUM FOIL",
+    "name_2": "5 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "VITAMIN B6 (PYRIDOXIN)",
+    "name_1": "SERUM IN ALUMINUM FOIL",
+    "name_2": "5 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "VITAMIN B7 (BIOTIN)",
+    "name_1": "SERUM IN ALUMINUM FOIL",
+    "name_2": "5 DAYS",
+    "price": 4500
+  },
+  {
+    "name": "VITAMIN B9 (FOLIC ACID)",
+    "name_1": "SERUM IN ALUMINUM FOIL",
+    "name_2": "5 DAYS",
+    "price": 1000
+  },
+  {
+    "name": "VITAMIN B12",
+    "name_1": "SERUM IN ALUMINUM FOIL",
+    "name_2": "SAME DAY",
+    "price": 1200
+  },
+  {
+    "name": "VITAMIN C",
+    "name_1": "SERUM/ LITHIUM HEPARIN",
+    "name_2": "5 DAYS",
+    "price": 4400
+  },
+  {
+    "name": "VITAMIN D 1 25-DIHYDROXY",
+    "name_1": "SERUM",
+    "name_2": "2 DAYS",
+    "price": 2400
+  },
+  {
+    "name": "VITAMIN D3 (25 OH)",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 2000
+  },
+  {
+    "name": "VITAMIN- E SERUM",
+    "name_1": "SERUM/EDTA IN FOIL",
+    "name_2": "5 DAYS",
+    "price": 4400
+  },
+  {
+    "name": "VMA (VANIL MANDELIC ACID)",
+    "name_1": "SERUM IN ALUMINUM FOIL",
+    "name_2": "5 DAYS",
+    "price": 3000
+  },
+  {
+    "name": "VwF FACTOR/ANTIGEN",
+    "name_1": "SERUM/CITRATE",
+    "name_2": "5 DAYS",
+    "price": 4000
+  },
+  {
+    "name": "WIDAL TEST",
+    "name_1": "SERUM",
+    "name_2": "SAME DAY",
+    "price": 200
+  },
+  {
+    "name": "ZN STAIN",
+    "name_2": "1 DAYS",
+    "price": 200
+  },
+  {
+    "name": "ZnT8",
+    "name_1": "SERUM/EDTA",
+    "name_2": "5 DAYS",
+    "price": 4000
+  },
+  {
+    "name": "ZINC Serum",
+    "name_1": "SERUM",
+    "name_2": "2 DAYS",
+    "price": 500
+  },
+  {
+    "name": "LACTATE",
+    "name_1": "SERUM, NAF PLASMA",
+    "name_2": "4 DAYS",
+    "price": 1600
+  },
+  {
+    "name": "RABBIES ANTIBODY",
+    "name_1": "SERUM",
+    "name_2": "7 DAYS",
+    "price": 8000
+  },
+  {
+    "name": "THYROXIN BINDING GLOBULIN (TBG)",
+    "name_1": "SERUM",
+    "name_2": "5 DAYS",
+    "price": 3000
+  }
+]
